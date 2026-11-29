@@ -4,7 +4,7 @@ description: "Fotostil und Bildwelt von Tim&Koko."
 translationKey: "photography"
 weight: 4
 downloadUrl: "https://drive.google.com/drive/folders/1FoZEFTqp_9FBZjsCwEZOfWiO73OVfiwb?usp=drive_link&download=1"
-downloadLabel: "Download"
+downloadLabel: "Zugriff anfragen"
 ---
 
 {{< lead >}}
