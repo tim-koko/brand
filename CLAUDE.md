@@ -14,7 +14,7 @@ This repo is **public**. Commits, PRs, issues and this file must not contain int
 
 - **Always update both languages:** every change in `content/de/` gets the same change in `content/en/`.
 - Layout building blocks are shortcodes in `layouts/shortcodes/`, for example `{{< img src="..." size="medium" align="right" >}}` or `{{< lead >}}…{{< /lead >}}`. Prefer them over CSS or template changes.
-- Always write **tim&koko** in lowercase. Use "Tim&Koko AG" only in legal context. German text uses Swiss spelling ("ss", never "ß").
+- Always write **tim&koko** in lowercase. Use "Tim&Koko AG" only in legal context. German text uses Swiss spelling ("ss", never "ß"). All language rules: `../processes/prozesse/tk-operative-prozesse/sprache-und-tonalitaet.md`.
 
 ## Related repos
 
@@ -22,8 +22,8 @@ tim&koko repos are cloned next to each other (`../<repo>`). If one is missing lo
 
 | Repo | Visibility | What's there |
 | --- | --- | --- |
-| `../processes` | private | Brand strategy (`prozesse/tk-operative-prozesse/markenstrategie.md`), marketing process (`marketing.md`), language and confidentiality rules (`kommunikations-guidelines.md`) |
-| `../content-toolkit` | private | How we write: brand voice (`brand/brand-voice.md`), skills for blog and LinkedIn posts |
+| `../processes` | private | Brand strategy (`prozesse/tk-operative-prozesse/markenstrategie.md`), marketing process (`marketing.md`), language and tone (`sprache-und-tonalitaet.md`), confidentiality (`kommunikations-guidelines.md`) |
+| `../content-toolkit` | private | Claude skills for blog and LinkedIn posts |
 | `../website` | public | tim-koko.ch, which uses the logo, colours and fonts from this guide |
 
 If you change something here that other repos depend on, such as colours, logo files or fonts, point out where `../website` or the processes docs need the same change.
