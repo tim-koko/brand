@@ -4,7 +4,7 @@ description: "Schriftarten und Textauszeichnung von Tim&Koko."
 translationKey: "typography"
 weight: 3
 downloadUrl: "https://drive.google.com/drive/folders/1NUhI755-2x0MDjO_TupzCQJqcPVBaTzI?usp=drive_link&download=1"
-downloadLabel: "Download"
+downloadLabel: "Zugriff anfragen"
 ---
 
 {{< lead >}}
